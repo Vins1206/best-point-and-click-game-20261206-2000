@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper's Last Night</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="scene" width="1280" height="800" aria-label="The Greyhook cove at dusk"></canvas>
+  <div id="hotspot-label" class="hidden"></div>
+  <div id="dialogue" class="hidden">
+    <p id="dialogue-speaker"></p>
+    <p id="dialogue-line"></p>
+    <p id="dialogue-hint">click or press Enter to continue — Esc to close</p>
+  </div>
+  <div id="toast" class="hidden"></div>
+  <div id="inventory" aria-label="Inventory">
+    <span id="inventory-title">Satchel</span>
+    <div id="inventory-slots"></div>
+    <span id="inventory-help">click an object, then a hotspot — keys 1 / 2 select, I hides</span>
+  </div>
+  <div id="ending" class="hidden">
+    <h1>The beacon burns again.</h1>
+    <p id="ending-line">Out past the rocks, the fog fleet turns away from Greyhook light.</p>
+    <p id="ending-sub">Mara did what the old keeper could no longer climb to do. Press R to play again.</p>
+  </div>
+  <div id="title-card">
+    <h1>The Lantern Keeper's Last Night</h1>
+    <p>A point-and-click tale of one apprentice, one old keeper, and a light that must not go out.</p>
+    <button id="begin-button" type="button">Begin — click to play</button>
+    <p class="title-help">Mouse to walk and use · Tab to cycle hotspots · Enter to use · 1 / 2 select objects</p>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
